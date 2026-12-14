@@ -229,6 +229,7 @@
 | [1248-count-number-of-nice-subarrays](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/1248-count-number-of-nice-subarrays) |
 | [2364-count-number-of-bad-pairs](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/2364-count-number-of-bad-pairs) |
 | [2427-number-of-common-factors](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/2427-number-of-common-factors) |
+| [2523-closest-prime-numbers-in-range](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/2523-closest-prime-numbers-in-range) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/3754-concatenate-non-zero-digits-and-multiply-by-sum-i) |
 ## Two Pointers
@@ -363,16 +364,20 @@
 | ------- |
 | [0204-count-primes](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/0204-count-primes) |
 | [2427-number-of-common-factors](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/2427-number-of-common-factors) |
+| [2523-closest-prime-numbers-in-range](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/2523-closest-prime-numbers-in-range) |
 ## Primality Test
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/0204-count-primes) |
+| [2523-closest-prime-numbers-in-range](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/2523-closest-prime-numbers-in-range) |
 ## Sieve Theory
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/0204-count-primes) |
+| [2523-closest-prime-numbers-in-range](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/2523-closest-prime-numbers-in-range) |
 ## Prime Number Sieve
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/0204-count-primes) |
+| [2523-closest-prime-numbers-in-range](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/2523-closest-prime-numbers-in-range) |
 <!---LeetCode Topics End-->
