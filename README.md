@@ -6,6 +6,7 @@
 | ------- |
 | [0045-jump-game-ii](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/0055-jump-game) |
+| [0084-largest-rectangle-in-histogram](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/0084-largest-rectangle-in-histogram) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0204-count-primes](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/0204-count-primes) |
@@ -247,6 +248,7 @@
 ## Stack
 |  |
 | ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/0084-largest-rectangle-in-histogram) |
 | [0094-binary-tree-inorder-traversal](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/0094-binary-tree-inorder-traversal) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0144-binary-tree-preorder-traversal](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/0144-binary-tree-preorder-traversal) |
@@ -358,6 +360,7 @@
 ## Monotonic Stack
 |  |
 | ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/0084-largest-rectangle-in-histogram) |
 | [0496-next-greater-element-i](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/0503-next-greater-element-ii) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
@@ -387,4 +390,8 @@
 | ------- |
 | [0204-count-primes](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/0204-count-primes) |
 | [2523-closest-prime-numbers-in-range](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/2523-closest-prime-numbers-in-range) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/0084-largest-rectangle-in-histogram) |
 <!---LeetCode Topics End-->
