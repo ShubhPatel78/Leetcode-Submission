@@ -10,6 +10,7 @@
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0204-count-primes](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/0204-count-primes) |
 | [0496-next-greater-element-i](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/0503-next-greater-element-ii) |
 | [0523-continuous-subarray-sum](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/0523-continuous-subarray-sum) |
 | [0713-subarray-product-less-than-k](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/0713-subarray-product-less-than-k) |
 | [0795-number-of-subarrays-with-bounded-maximum](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/0795-number-of-subarrays-with-bounded-maximum) |
@@ -251,6 +252,7 @@
 | [0144-binary-tree-preorder-traversal](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/0145-binary-tree-postorder-traversal) |
 | [0496-next-greater-element-i](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/0503-next-greater-element-ii) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 ## Tree
 |  |
@@ -357,6 +359,7 @@
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/0503-next-greater-element-ii) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 ## Enumeration
 |  |
