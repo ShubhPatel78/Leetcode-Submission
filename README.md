@@ -30,6 +30,7 @@
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/1700-number-of-students-unable-to-eat-lunch) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/1846-maximum-element-after-decreasing-and-rearranging) |
 | [1854-maximum-population-year](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/1854-maximum-population-year) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
@@ -246,6 +247,7 @@
 | [0204-count-primes](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/0204-count-primes) |
 | [0523-continuous-subarray-sum](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/0523-continuous-subarray-sum) |
 | [1248-count-number-of-nice-subarrays](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/1248-count-number-of-nice-subarrays) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2364-count-number-of-bad-pairs](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/2364-count-number-of-bad-pairs) |
 | [2427-number-of-common-factors](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/2427-number-of-common-factors) |
 | [2523-closest-prime-numbers-in-range](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/2523-closest-prime-numbers-in-range) |
@@ -424,6 +426,7 @@
 | ------- |
 | [1094-car-pooling](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/1094-car-pooling) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/1700-number-of-students-unable-to-eat-lunch) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2073-time-needed-to-buy-tickets](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/2073-time-needed-to-buy-tickets) |
 ## Bracket Sequences
 |  |
@@ -434,9 +437,14 @@
 | ------- |
 | [0933-number-of-recent-calls](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/0933-number-of-recent-calls) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/1700-number-of-students-unable-to-eat-lunch) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2073-time-needed-to-buy-tickets](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/2073-time-needed-to-buy-tickets) |
 ## Data Stream
 |  |
 | ------- |
 | [0933-number-of-recent-calls](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/0933-number-of-recent-calls) |
+## Recursion
+|  |
+| ------- |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/1823-find-the-winner-of-the-circular-game) |
 <!---LeetCode Topics End-->
