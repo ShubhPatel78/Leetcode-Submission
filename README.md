@@ -29,6 +29,7 @@
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/1846-maximum-element-after-decreasing-and-rearranging) |
 | [1854-maximum-population-year](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/1854-maximum-population-year) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
@@ -272,6 +273,7 @@
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 ## Tree
 |  |
 | ------- |
@@ -421,6 +423,7 @@
 |  |
 | ------- |
 | [1094-car-pooling](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/1094-car-pooling) |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [2073-time-needed-to-buy-tickets](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/2073-time-needed-to-buy-tickets) |
 ## Bracket Sequences
 |  |
@@ -430,6 +433,7 @@
 |  |
 | ------- |
 | [0933-number-of-recent-calls](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/0933-number-of-recent-calls) |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [2073-time-needed-to-buy-tickets](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/2073-time-needed-to-buy-tickets) |
 ## Data Stream
 |  |
