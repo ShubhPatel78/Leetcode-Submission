@@ -142,6 +142,7 @@
 | ------- |
 | [0045-jump-game-ii](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/0055-jump-game) |
+| [0649-dota2-senate](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/0649-dota2-senate) |
 | [0881-boats-to-save-people](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/0881-boats-to-save-people) |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/1846-maximum-element-after-decreasing-and-rearranging) |
 | [2285-maximum-total-importance-of-roads](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/2285-maximum-total-importance-of-roads) |
@@ -195,6 +196,7 @@
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/0567-permutation-in-string) |
+| [0649-dota2-senate](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/0649-dota2-senate) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
@@ -438,6 +440,7 @@
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/0225-implement-stack-using-queues) |
+| [0649-dota2-senate](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/0649-dota2-senate) |
 | [0933-number-of-recent-calls](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/0933-number-of-recent-calls) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/1823-find-the-winner-of-the-circular-game) |
