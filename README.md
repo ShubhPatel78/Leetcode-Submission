@@ -358,6 +358,7 @@
 | ------- |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0731-my-calendar-ii](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/0731-my-calendar-ii) |
+| [0933-number-of-recent-calls](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/0933-number-of-recent-calls) |
 ## Linked List
 |  |
 | ------- |
@@ -423,4 +424,12 @@
 |  |
 | ------- |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+## Queue
+|  |
+| ------- |
+| [0933-number-of-recent-calls](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/0933-number-of-recent-calls) |
+## Data Stream
+|  |
+| ------- |
+| [0933-number-of-recent-calls](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/0933-number-of-recent-calls) |
 <!---LeetCode Topics End-->
