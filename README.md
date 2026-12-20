@@ -65,6 +65,7 @@
 | [1311-get-watched-videos-by-your-friends](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/1311-get-watched-videos-by-your-friends) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/2225-find-players-with-zero-or-one-losses) |
+| [2262-total-appeal-of-a-string](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/2262-total-appeal-of-a-string) |
 | [2364-count-number-of-bad-pairs](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/2364-count-number-of-bad-pairs) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 | [2418-sort-the-people](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/2418-sort-the-people) |
@@ -204,6 +205,7 @@
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/2024-maximize-the-confusion-of-an-exam) |
+| [2262-total-appeal-of-a-string](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/2262-total-appeal-of-a-string) |
 | [2418-sort-the-people](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/2418-sort-the-people) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 | [2833-furthest-point-from-origin](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/2833-furthest-point-from-origin) |
@@ -238,6 +240,7 @@
 | [0055-jump-game](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/0055-jump-game) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0799-champagne-tower](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/0799-champagne-tower) |
+| [2262-total-appeal-of-a-string](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/2262-total-appeal-of-a-string) |
 ## Binary Search
 |  |
 | ------- |
