@@ -209,6 +209,7 @@
 | [2418-sort-the-people](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/2418-sort-the-people) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 | [2833-furthest-point-from-origin](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/2833-furthest-point-from-origin) |
+| [3894-traffic-signal-color](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/3894-traffic-signal-color) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -262,6 +263,7 @@
 | [2523-closest-prime-numbers-in-range](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/2523-closest-prime-numbers-in-range) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/3754-concatenate-non-zero-digits-and-multiply-by-sum-i) |
+| [3894-traffic-signal-color](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/3894-traffic-signal-color) |
 ## Two Pointers
 |  |
 | ------- |
@@ -439,6 +441,7 @@
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2073-time-needed-to-buy-tickets](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/2073-time-needed-to-buy-tickets) |
+| [3894-traffic-signal-color](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/3894-traffic-signal-color) |
 ## Bracket Sequences
 |  |
 | ------- |
