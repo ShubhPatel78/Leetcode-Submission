@@ -30,6 +30,7 @@
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
+| [1589-maximum-sum-obtained-of-any-permutation](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/1589-maximum-sum-obtained-of-any-permutation) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/1846-maximum-element-after-decreasing-and-rearranging) |
@@ -108,6 +109,7 @@
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1094-car-pooling](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/1094-car-pooling) |
 | [1311-get-watched-videos-by-your-friends](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/1311-get-watched-videos-by-your-friends) |
+| [1589-maximum-sum-obtained-of-any-permutation](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/1589-maximum-sum-obtained-of-any-permutation) |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/1846-maximum-element-after-decreasing-and-rearranging) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/2225-find-players-with-zero-or-one-losses) |
 | [2285-maximum-total-importance-of-roads](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/2285-maximum-total-importance-of-roads) |
@@ -151,6 +153,7 @@
 | [0055-jump-game](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/0055-jump-game) |
 | [0649-dota2-senate](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/0649-dota2-senate) |
 | [0881-boats-to-save-people](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/0881-boats-to-save-people) |
+| [1589-maximum-sum-obtained-of-any-permutation](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/1589-maximum-sum-obtained-of-any-permutation) |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/1846-maximum-element-after-decreasing-and-rearranging) |
 | [2285-maximum-total-importance-of-roads](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/2285-maximum-total-importance-of-roads) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/2486-append-characters-to-string-to-make-subsequence) |
@@ -193,6 +196,7 @@
 | [1094-car-pooling](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/1094-car-pooling) |
 | [1248-count-number-of-nice-subarrays](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/1248-count-number-of-nice-subarrays) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+| [1589-maximum-sum-obtained-of-any-permutation](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/1589-maximum-sum-obtained-of-any-permutation) |
 | [1854-maximum-population-year](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/1854-maximum-population-year) |
 | [1893-check-if-all-the-integers-in-a-range-are-covered](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/1893-check-if-all-the-integers-in-a-range-are-covered) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/2024-maximize-the-confusion-of-an-exam) |
