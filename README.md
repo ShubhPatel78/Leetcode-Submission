@@ -257,6 +257,7 @@
 |  |
 | ------- |
 | [0222-count-complete-tree-nodes](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/0222-count-complete-tree-nodes) |
+| [0278-first-bad-version](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/0278-first-bad-version) |
 | [0713-subarray-product-less-than-k](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/0713-subarray-product-less-than-k) |
 | [0731-my-calendar-ii](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/0731-my-calendar-ii) |
 | [1004-max-consecutive-ones-iii](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/1004-max-consecutive-ones-iii) |
@@ -480,4 +481,8 @@
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/0239-sliding-window-maximum) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/ShubhPatel1478/Leetcode-Submission/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
